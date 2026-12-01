@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111018">
+  <title>A little note for Johara</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="scene">
+    <div class="glow"></div>
+    <section class="gate" id="gate">
+      <div class="eyebrow">A little something for you</div>
+      <div class="lock" aria-hidden="true">♡</div>
+      <h1>For Johara</h1>
+      <p class="intro">There’s a little note waiting for you.</p>
+      <form id="passwordForm">
+        <label for="password">Enter the password</label>
+        <input id="password" type="password" placeholder="Password" autocomplete="off" required>
+        <p class="hint"><strong>Hint:</strong> What type of meat does your best friend sing about?</p>
+        <button type="submit">Unlock your note</button>
+        <p class="error" id="error" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="letter-wrap hidden" id="letterWrap" aria-live="polite">
+      <div class="letter">
+        <div class="small-heart">♡</div>
+        <p class="salutation">Hey Johara,</p>
+        <p class="message">I have been thinking about you the entire day. This situation is killing me, and I just wanted to check in and ask…</p>
+        <p class="question">Are you okay?</p>
+        <div class="signature">I'm thinking of you <span>♡</span></div>
+      </div>
+      <button class="back-button" id="backButton" type="button">Read it again</button>
+    </section>
+    <footer>Made with care, just for you.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
